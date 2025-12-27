@@ -1,0 +1,8 @@
+# Todo List Web Application Requirements
+flask==2.3.3
+flask-cors==4.0.0
+
+# Optional dependencies for enhanced features:
+# colorama>=0.4.4  # For colored terminal output
+# click>=8.0.0     # For more advanced CLI features
+# rich>=12.0.0     # For beautiful terminal formatting
